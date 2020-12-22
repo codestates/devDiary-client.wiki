@@ -6,7 +6,7 @@
 [Client] / #88 / edit: app.js
 
 ### branch 이름 형식 -
-\#23/feature_name
+feature/\#23/feature_name
 
 ### 변수 이름 - Camel-case
 clientLogin
