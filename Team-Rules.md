@@ -1,4 +1,3 @@
-# Team Rules:
 ### PR 형식
 [Client] / #88 / feature: 댓글 작성 기능
 
