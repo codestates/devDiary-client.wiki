@@ -2,7 +2,7 @@
 [Client] / #88 / feature: 댓글 작성 기능
 
 ### Commit message 형식 
-[Client] / #88 / feature: 댓글 작성 기능
+[Client] / #88 / feature: 댓글 작성 기능  
 [Client] / #88 / edit: app.js
 
 ### branch 이름 형식 -
