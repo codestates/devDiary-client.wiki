@@ -2,7 +2,7 @@
 [Client] / #88 / feature: 댓글 작성 기능
 
 ### Commit message 형식 
-기능구현 완료했을 때 : [Client] / #88 / feature: 댓글 작성 기능 (기능명)
+기능구현 완료했을 때 : [Client] / #88 / feature: 댓글 작성 기능 (기능명)  
 기능구현 미완일 때 : [Client] / #88 / edit: app.js (수정한 파일명)
 
 ### branch 이름 형식 -
