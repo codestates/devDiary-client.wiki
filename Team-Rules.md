@@ -15,7 +15,7 @@ clientLogin
 clientSide
 
 ### node & npm 버전 통일 -
-Node v12.18.3
+Node v12.18.3  
 NPM v6.14.8
 
 ##### 상벌제도
