@@ -1,8 +1,8 @@
 ### PR 형식
 [Client] / #88 / feature: 댓글 작성 기능
 
-### Commit message 형식 
-기능구현 완료했을 때 : [Client] / #88 / feature: 댓글 작성 기능 (기능명)  
+### Commit / Pull Request message 형식 
+기능구현 완료했을 때 : [Client] / #88 / feature: 댓글 작성 기능 (기능명)  *\*PR은 반드시 구현 끝나고 해야합니다!*  
 기능구현 미완일 때 : [Client] / #88 / edit: app.js (수정한 파일명)
 
 ### branch 이름 형식 -
