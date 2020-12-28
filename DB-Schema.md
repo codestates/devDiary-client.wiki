@@ -1,1 +1,1 @@
-![devDiary (2)](https://user-images.githubusercontent.com/59241017/103185932-f0e0ee80-4901-11eb-94a0-339e59856416.png)
+![devDiary (3)](https://user-images.githubusercontent.com/59241017/103186261-2b975680-4903-11eb-9163-1083021c8ec8.png)
